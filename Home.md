@@ -1,4 +1,11 @@
-Welcome to the Crash-web Wiki, Examples of a query
+Welcome to the Crash-web Wiki,
+I would like the map of the crashes to be a heat map
+I would like to do a spatial search on the map, for example
+
+Choose date and time parameters, then drag a polygon
+
+
+ Examples of a query
 
 I could just choose to look at the last 7 days, or the last 30 days, in which case I would move direct to location and then to severity and contributing factors
 
